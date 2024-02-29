@@ -1,5 +1,5 @@
 # 💫 About Me:
-💬 Ask me about Angular, Symfony
+💬 Ask me about Symfony
 
 📫 How to reach me derkaouihassan19@gmail.com
 
