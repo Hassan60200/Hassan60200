@@ -1,6 +1,4 @@
 # 💫 About Me:
-🌱 I’m currently learning Spring Boot
-
 💬 Ask me about Angular, Symfony
 
 📫 How to reach me derkaouihassan19@gmail.com
